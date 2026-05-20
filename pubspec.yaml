@@ -1,0 +1,36 @@
+name: galeria_app
+description: Aplikacja Galeria - przeglądanie zdjęć i filmów
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_riverpod: ^2.6.1
+  state_notifier: ^1.0.0
+
+  photo_manager: ^3.9.0
+  photo_manager_image_provider: ^2.2.0
+
+  video_player: ^2.9.2
+  extended_image: ^10.0.1
+  file_picker: ^10.3.10
+  path_provider: ^2.1.5
+  flex_color_scheme: ^8.4.0
+  intl: ^0.20.2
+  permission_handler: ^11.3.1
+  photo_view: ^0.15.0
+  share_plus: ^12.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets: []
